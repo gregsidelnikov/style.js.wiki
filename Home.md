@@ -1,6 +1,6 @@
 Welcome to the style.js wiki!
 
-<code>        var style     = new Style();
+        var style     = new Style();
         var myPadding = style.padding(5);
         var myCursor  = style.cursor("pointer");
         var myBorder  = style.border("2px solid blue");
@@ -25,4 +25,4 @@ Welcome to the style.js wiki!
 
         ReactDOM.render(<Button />, root, ()=>{
             console.log("This button was rendered!");
-        });</code>
+        });
