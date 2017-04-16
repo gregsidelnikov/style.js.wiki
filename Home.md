@@ -1,4 +1,4 @@
-Welcome to the style.js wiki!
+**Welcome to the style.js wiki!**
 
 Include style.js on your page:
 
