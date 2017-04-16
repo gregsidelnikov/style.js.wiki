@@ -1,6 +1,6 @@
 **Welcome to the style.js wiki!**
 
-style.js is a CSS library created to make CSS easy in React.
+style.js is a CSS library created to make CSS in React easy.
 
 Include style.js on your page:
 
