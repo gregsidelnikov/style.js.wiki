@@ -1,5 +1,11 @@
 Welcome to the style.js wiki!
 
+Include style.js on your page:
+
+    <script src = "style.js"></script>
+
+Examples:
+
         var style     = new Style();
         var myPadding = style.padding(5);
         var myCursor  = style.cursor("pointer");
